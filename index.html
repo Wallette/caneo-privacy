@@ -1,14 +1,15 @@
 <!DOCTYPE html>
 <!--
   Politique de confidentialité de Caneo, en français puis en anglais. Un seul fichier, sans script ni contenu extérieur.
-  Les attributs data-permission sont comparés à app.json par src/contracts/privacyPolicyLot44.test.ts.
+  Les attributs data-permission sont comparés à app.json par src/contracts/privacyPolicyLot44.test.ts, et ce qui est dit d’Internet au
+  code de l’app par src/contracts/privacyTruthLot53.test.ts.
 -->
 <html lang="fr">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'">
-<meta name="description" content="Caneo garde tes cartes sur ton iPhone et ne collecte aucune donnée. Caneo keeps your cards on your iPhone and collects no data.">
+<meta name="description" content="Caneo garde vos cartes sur votre iPhone et ne reçoit jamais ce que vous y écrivez. Caneo keeps your cards on your iPhone and never receives what you write in them.">
 <meta name="color-scheme" content="light dark">
 <title>Politique de confidentialité de Caneo – Privacy Policy</title>
 <style>
@@ -123,54 +124,70 @@
 <main>
 <article id="fr" lang="fr">
   <h1>Politique de confidentialité</h1>
-  <p class="date">Caneo pour iPhone. Mise à jour le <time datetime="2026-12-26">26 décembre 2026</time>.</p>
-  <p class="lead">Caneo garde tes cartes sur ton iPhone. L’app n’a ni compte ni serveur : rien de ce que tu y écris ne nous parvient.</p>
+  <p class="date">Caneo pour iPhone. Mise à jour le <time datetime="2026-12-28">28 décembre 2026</time>.</p>
+  <p class="lead">Caneo garde vos cartes sur votre iPhone, sans compte. Rien de ce que vous y écrivez ne nous parvient. Internet ne sert qu’à ajouter une carte à Apple Wallet, quand vous le demandez.</p>
 
-  <h2>Aucune donnée collectée</h2>
-  <p>Nous ne collectons aucune donnée sur toi, et nous n’en vendons ni n’en transmettons à personne. Caneo fonctionne hors ligne et ne se connecte à aucun serveur. L’app ne contient ni publicité, ni mesure d’audience, ni traceur, et n’envoie aucun rapport de plantage.</p>
-  <p>De son côté, Apple donne aux développeurs le nombre total de téléchargements et, si tu l’as accepté dans les réglages de ton iPhone, des rapports techniques qui ne t’identifient pas.</p>
+  <h2>Nous ne gardons aucune donnée sur vous</h2>
+  <p>Nous ne gardons aucune donnée sur votre utilisation de Caneo, et nous n’en vendons aucune. Vos cartes et leurs QR codes s’affichent sans Internet. Une seule fonction se connecte à un service : l’ajout d’une carte à Apple Wallet, expliqué plus bas. L’app ne contient ni publicité, ni mesure d’audience, ni traceur, et n’envoie aucun rapport de plantage.</p>
+  <p>De son côté, Apple donne aux développeurs le nombre total de téléchargements et, si vous l’avez accepté dans les réglages de votre iPhone, des rapports techniques qui ne vous identifient pas.</p>
 
-  <h2>Ce qui est enregistré sur ton iPhone</h2>
+  <h2>Ce qui est enregistré sur votre iPhone</h2>
   <dl>
-    <div><dt>Cartes et Caneo</dt><dd>Les informations que tu y écris, leurs couleurs et leur ordre.</dd></div>
+    <div><dt>Cartes et Caneo</dt><dd>Les informations que vous y écrivez, leurs couleurs et leur ordre.</dd></div>
     <div><dt>Profil</dt><dd>Nom, métier, entreprise, école, filière, téléphone, e-mail, adresse et photo. Tout est facultatif.</dd></div>
-    <div><dt>Photos choisies</dt><dd>Une copie de chaque photo que tu mets sur ton profil ou sur une carte. Caneo en retire les métadonnées, dont le lieu de la prise de vue.</dd></div>
-    <div><dt>Historiques</dt><dd>Les cartes que tu as montrées et à quelle heure, jamais à qui. Les QR codes que tu as scannés et leur contenu.</dd></div>
+    <div><dt>Photos choisies</dt><dd>Une copie de chaque photo que vous mettez sur votre profil ou sur une carte. Caneo en retire les métadonnées, dont le lieu de la prise de vue.</dd></div>
+    <div><dt>Historiques</dt><dd>Les cartes que vous avez montrées et à quelle heure, jamais à qui. Les QR codes que vous avez scannés et leur contenu.</dd></div>
     <div><dt>Réglages</dt><dd>Langue, thème et affichage.</dd></div>
-    <div><dt>Copies de secours</dt><dd>Une copie de tes données, gardée sur le téléphone, quand Caneo doit les convertir ou en réparer une partie.</dd></div>
+    <div><dt>Apple Wallet</dt><dd>Pour chaque carte ajoutée, un numéro tiré au hasard : si vous l’ajoutez de nouveau, elle remplace la première. Et, pour l’app, le nom d’une clé et un jeton, qui montrent à notre service que la demande vient bien de Caneo.</dd></div>
+    <div><dt>Corbeille</dt><dd>Les cartes et les Caneo que vous supprimez, avec leur photo, pour que vous puissiez les restaurer. Après 30 jours, ils sont effacés définitivement quand vous utilisez Caneo.</dd></div>
+    <div><dt>Copies de secours</dt><dd>Une copie de vos données, gardée sur le téléphone, quand Caneo doit les convertir ou en réparer une partie, ou avant de les remplacer par une sauvegarde que vous importez.</dd></div>
   </dl>
-  <p>Ces données sont dans l’espace de ton iPhone réservé à Caneo, avec un stockage local appelé AsyncStorage. Caneo les exclut de la sauvegarde iCloud. L’app n’ajoute pas son propre chiffrement : c’est celui d’iOS qui les protège, si ton iPhone a un code.</p>
+  <p>Ces données sont dans l’espace de votre iPhone réservé à Caneo, avec un stockage local appelé AsyncStorage. Caneo les exclut de la sauvegarde iCloud. L’app n’ajoute pas son propre chiffrement : c’est celui d’iOS qui les protège, si votre iPhone a un code.</p>
 
   <h2>Autorisations</h2>
-  <p>iOS te demande ton accord la première fois que tu utilises la fonction concernée. Tu peux refuser, ou changer d’avis dans les réglages de ton iPhone : le reste de l’app continue de marcher.</p>
+  <p>iOS vous demande votre accord la première fois que vous utilisez la fonction concernée. Vous pouvez refuser, ou changer d’avis dans les réglages de votre iPhone : le reste de l’app continue de marcher.</p>
   <dl>
-    <div data-permission="NSCameraUsageDescription"><dt>Appareil photo</dt><dd>Pour lire un QR code dans le Scanner. L’image est analysée sur ton iPhone ; Caneo n’enregistre ni photo ni vidéo.</dd></div>
-    <div data-permission="NSPhotoLibraryUsageDescription"><dt>Photos</dt><dd>Pour choisir ta photo de profil ou le fond d’une carte. Caneo ne copie que la photo que tu choisis, et ne change pas l’original.</dd></div>
-    <div data-permission="NSPhotoLibraryAddUsageDescription"><dt>Ajout aux photos</dt><dd>Seulement si tu choisis d’enregistrer l’image d’un QR code dans ta photothèque.</dd></div>
-    <div data-permission="NSContactsUsageDescription"><dt>Contacts</dt><dd>Pour créer un contact à partir d’une carte ou d’un QR code scanné, quand tu le demandes. Caneo ne lit jamais ton carnet d’adresses.</dd></div>
+    <div data-permission="NSCameraUsageDescription"><dt>Appareil photo</dt><dd>Pour lire un QR code dans le Scanner. L’image est analysée sur votre iPhone ; Caneo n’enregistre ni photo ni vidéo.</dd></div>
+    <div data-permission="NSPhotoLibraryUsageDescription"><dt>Photos</dt><dd>Pour choisir votre photo de profil ou le fond d’une carte. Caneo ne copie que la photo que vous choisissez, et ne change pas l’original.</dd></div>
+    <div data-permission="NSPhotoLibraryAddUsageDescription"><dt>Ajout aux photos</dt><dd>Seulement si vous choisissez d’enregistrer l’image d’un QR code dans votre photothèque.</dd></div>
+    <div data-permission="NSContactsUsageDescription"><dt>Contacts</dt><dd>Pour créer un contact à partir d’une carte ou d’un QR code scanné, quand vous le demandez. Caneo ne lit jamais votre carnet d’adresses.</dd></div>
     <div data-permission="NSMicrophoneUsageDescription"><dt>Micro</dt><dd>Jamais utilisé ni demandé. L’app contient seulement un texte à ce sujet, car iOS l’exige pour le composant qui gère l’appareil photo.</dd></div>
   </dl>
-  <p>Caneo ne demande ni ta position, ni l’envoi de notifications, ni l’autorisation de te suivre. L’app ne lit le presse-papiers que lorsque tu touches le bouton Coller.</p>
+  <p>Caneo ne demande ni votre position, ni l’envoi de notifications, ni l’autorisation de vous suivre. L’app ne lit le presse-papiers que lorsque vous touchez le bouton Coller.</p>
 
-  <h2>Ce qui sort de l’app, quand tu le décides</h2>
+  <h2>Ce qui sort de l’app, quand vous le décidez</h2>
   <dl>
     <div><dt>Montrer un QR code</dt><dd>La personne qui le scanne reçoit les informations de la carte.</dd></div>
-    <div><dt>Partager</dt><dd>Le message, la fiche contact ou l’image part avec l’app que tu choisis, vers la personne que tu choisis.</dd></div>
+    <div><dt>Partager</dt><dd>Le message, la fiche contact ou l’image part avec l’app que vous choisissez, vers la personne que vous choisissez.</dd></div>
     <div><dt>Ouvrir un lien</dt><dd>Le site ou l’app qui s’ouvre applique ses propres règles de confidentialité.</dd></div>
-    <div><dt>Exporter tes cartes</dt><dd>Le fichier contient tes cartes, ton profil et tes historiques, sans les photos. Il n’est pas chiffré : range‑le dans un endroit sûr.</dd></div>
+    <div><dt>Exporter vos cartes</dt><dd>Le fichier contient vos cartes, vos Caneo, votre profil et vos historiques, sans les photos ni la corbeille. Il n’est pas chiffré : rangez‑le dans un endroit sûr.</dd></div>
+    <div><dt>Ajouter à Apple Wallet</dt><dd>La carte va dans l’app d’Apple, avec son QR code. Le détail est juste en dessous.</dd></div>
   </dl>
 
-  <h2>Supprimer tes données</h2>
-  <p>Tu peux supprimer une carte, ou tout effacer d’un coup dans <strong>Réglages › Effacer mes données</strong>. Cette action supprime tes cartes, tes Caneo, ton profil, tes photos dans l’app, tes historiques, les copies de secours et les fichiers temporaires. Seuls restent la langue, le thème et les réglages d’affichage.</p>
-  <p>Supprimer l’app de ton iPhone efface aussi ces réglages. Comme nous n’avons aucune copie, nous ne pouvons rien récupérer après un effacement.</p>
+  <h2>Ajouter une carte à Apple Wallet</h2>
+  <p>Rien ne part avant que vous touchiez le bouton d’Apple Wallet, que votre iPhone peut appeler « app Cartes ». La carte est fabriquée sur votre iPhone. Apple demande qu’elle soit signée : un petit service de Caneo le fait, sans la voir.</p>
+  <dl>
+    <div><dt>Ce que notre service reçoit</dt><dd>Des empreintes : de longs nombres calculés à partir des fichiers de la carte, qui ne permettent pas de retrouver ce qu’elle contient. Et une preuve que la demande vient bien de l’app Caneo.</dd></div>
+    <div><dt>Ce qu’il ne reçoit jamais</dt><dd>Votre QR code, vos textes, vos couleurs, l’image de la carte et votre photo.</dd></div>
+    <div><dt>Ce qu’il garde</dt><dd>Rien. Il n’a ni base de données ni journal. L’adresse IP de votre connexion lui sert seulement à limiter le nombre de demandes par minute.</dd></div>
+    <div><dt>Cloudflare</dt><dd>Cette entreprise héberge le service. Elle voit l’adresse IP, l’heure et la taille de chaque demande, et les traite selon sa propre politique : cloudflare.com/privacypolicy.</dd></div>
+    <div><dt>Apple, pour la preuve</dt><dd>La première fois, et si la preuve doit être refaite, votre iPhone demande à Apple de certifier que l’app est bien Caneo.</dd></div>
+    <div><dt>Apple, pour la carte</dt><dd>Quand vous ajoutez la carte, votre iPhone envoie à Apple ce qu’il faut pour l’afficher, dont ce qui est visible dessus. Apple l’associe à votre compte Apple et le garde tant que la carte reste dans Wallet. Selon vos réglages iCloud, elle peut aussi apparaître sur vos autres appareils. Votre photo n’en fait jamais partie. Les règles d’Apple : apple.com/legal/privacy/data/fr/wallet.</dd></div>
+  </dl>
+
+  <h2>Supprimer vos données</h2>
+  <p>Une carte ou un Caneo supprimé va dans <strong>Réglages › Corbeille</strong>. Vous pouvez l’y supprimer définitivement tout de suite, ou vider toute la corbeille.</p>
+  <p>Vous pouvez aussi tout effacer d’un coup dans <strong>Réglages › Effacer mes données</strong>. Cette action supprime vos cartes, vos Caneo, la corbeille, votre profil, vos photos dans l’app, vos historiques, les copies de secours et les fichiers temporaires. Seuls restent la langue, le thème et les réglages d’affichage.</p>
+  <p>Supprimer l’app de votre iPhone efface aussi ces réglages. Comme nous n’avons aucune copie, nous ne pouvons rien récupérer après un effacement.</p>
+  <p><strong>Les cartes ajoutées à Apple Wallet y restent</strong>, même si vous effacez vos données ou supprimez Caneo. Pour les enlever, ouvrez Wallet, touchez la carte, puis le bouton Plus et Supprimer la carte. Apple efface alors les informations qui vont avec.</p>
   <p>Ce qui est déjà sorti de Caneo n’est pas effacé : messages et fichiers envoyés, contacts créés, images enregistrées et photos d’origine.</p>
 
-  <h2>Tes droits</h2>
-  <p>Tu consultes, corriges, exportes et supprimes tes données directement dans l’app. Nous n’en détenons aucune, y compris sur les enfants.</p>
+  <h2>Vos droits</h2>
+  <p>Vous consultez, corrigez, exportez et supprimez vos données directement dans l’app. En dehors des messages que vous nous écrivez, nous n’en gardons aucune, y compris sur les enfants.</p>
 
   <h2>Nous écrire</h2>
-  <p>Pour toute question : <a class="mail" href="mailto:abasse.minte.2004@icloud.com">abasse.minte.2004@icloud.com</a></p>
-  <p>Si tu nous écris, nous recevons ton adresse e-mail et ton message. Ils servent seulement à te répondre, et tu peux nous demander de les supprimer.</p>
+  <p>Pour toute question : <a class="mail" href="mailto:wallette.pro@gmail.com">wallette.pro@gmail.com</a></p>
+  <p>Si vous nous écrivez, nous recevons votre adresse e-mail et votre message. Ils servent seulement à vous répondre, et vous pouvez nous demander de les supprimer.</p>
 
   <h2>Changements</h2>
   <p>Si le fonctionnement de Caneo change, cette page sera mise à jour, avec une nouvelle date en haut.</p>
@@ -178,11 +195,11 @@
 
 <article id="en" lang="en">
   <h1>Privacy Policy</h1>
-  <p class="date">Caneo for iPhone. Updated <time datetime="2026-12-26">December 26, 2026</time>.</p>
-  <p class="lead">Caneo keeps your cards on your iPhone. The app has no account and no server: nothing you write in it ever reaches us.</p>
+  <p class="date">Caneo for iPhone. Updated <time datetime="2026-12-28">December 28, 2026</time>.</p>
+  <p class="lead">Caneo keeps your cards on your iPhone, with no account. Nothing you write in it ever reaches us. The internet is used only to add a card to Apple Wallet, when you ask for it.</p>
 
-  <h2>No data collected</h2>
-  <p>We collect no data about you, and we never sell or pass on any. Caneo works offline and does not connect to any server. The app contains no ads, no analytics and no trackers, and it sends no crash reports.</p>
+  <h2>We keep no data about you</h2>
+  <p>We keep no data about how you use Caneo, and we sell none. Your cards and their QR codes show without internet. Only one feature connects to a service: adding a card to Apple Wallet, explained below. The app contains no ads, no analytics and no trackers, and it sends no crash reports.</p>
   <p>Separately, Apple gives developers the total number of downloads and, if you agreed to this in your iPhone settings, technical reports that do not identify you.</p>
 
   <h2>What is stored on your iPhone</h2>
@@ -192,7 +209,9 @@
     <div><dt>Photos you choose</dt><dd>A copy of each photo you put on your profile or on a card. Caneo removes its metadata, including where it was taken.</dd></div>
     <div><dt>History</dt><dd>Which cards you showed and at what time, never to whom. The QR codes you scanned and what they contained.</dd></div>
     <div><dt>Settings</dt><dd>Language, theme and display.</dd></div>
-    <div><dt>Safety copies</dt><dd>A copy of your data, kept on the phone, when Caneo has to convert it or repair part of it.</dd></div>
+    <div><dt>Apple Wallet</dt><dd>For each card you add, a random number: if you add the card again, it replaces the first one. And, for the app, the name of a key and a token, which show our service that the request really comes from Caneo.</dd></div>
+    <div><dt>Trash</dt><dd>The cards and Caneo you delete, with their photo, so that you can restore them. After 30 days, they are permanently erased when you use Caneo.</dd></div>
+    <div><dt>Safety copies</dt><dd>A copy of your data, kept on the phone, when Caneo has to convert it or repair part of it, or before replacing it with a backup you import.</dd></div>
   </dl>
   <p>This data is in the space your iPhone reserves for Caneo, in local storage called AsyncStorage. Caneo excludes it from iCloud backup. The app does not add its own encryption: iOS encryption protects the data if your iPhone has a passcode.</p>
 
@@ -212,19 +231,33 @@
     <div><dt>Showing a QR code</dt><dd>The person who scans it receives the information on the card.</dd></div>
     <div><dt>Sharing</dt><dd>The message, contact file or image goes through the app you choose, to the person you choose.</dd></div>
     <div><dt>Opening a link</dt><dd>The website or app that opens applies its own privacy rules.</dd></div>
-    <div><dt>Exporting your cards</dt><dd>The file contains your cards, profile and history, without the photos. It is not encrypted: keep it somewhere safe.</dd></div>
+    <div><dt>Exporting your cards</dt><dd>The file contains your cards, Caneo, profile and history, without the photos or the trash. It is not encrypted: keep it somewhere safe.</dd></div>
+    <div><dt>Adding to Apple Wallet</dt><dd>The card goes into Apple’s app, with its QR code. The details are just below.</dd></div>
+  </dl>
+
+  <h2>Adding a card to Apple Wallet</h2>
+  <p>Nothing leaves before you tap the Apple Wallet button. The card is made on your iPhone. Apple requires it to be signed: a small Caneo service does this without seeing the card.</p>
+  <dl>
+    <div><dt>What our service receives</dt><dd>Fingerprints: long numbers calculated from the card’s files, which cannot be used to find out what the card contains. And proof that the request really comes from the Caneo app.</dd></div>
+    <div><dt>What it never receives</dt><dd>Your QR code, your texts, your colors, the card’s image and your photo.</dd></div>
+    <div><dt>What it keeps</dt><dd>Nothing. It has no database and no logs. The IP address of your connection is used only to limit the number of requests per minute.</dd></div>
+    <div><dt>Cloudflare</dt><dd>This company hosts the service. It sees the IP address, time and size of each request, and handles them under its own policy: cloudflare.com/privacypolicy.</dd></div>
+    <div><dt>Apple, for the proof</dt><dd>The first time, and whenever the proof has to be renewed, your iPhone asks Apple to certify that the app really is Caneo.</dd></div>
+    <div><dt>Apple, for the card</dt><dd>When you add the card, your iPhone sends Apple what is needed to display it, including what is visible on it. Apple associates this with your Apple Account and keeps it as long as the card stays in Wallet. Depending on your iCloud settings, the card may also appear on your other devices. Your photo is never part of it. Apple’s rules: apple.com/legal/privacy/data/en/wallet.</dd></div>
   </dl>
 
   <h2>Deleting your data</h2>
-  <p>You can delete a single card, or erase everything at once in <strong>Settings › Erase my data</strong>. This removes your cards, your Caneo, your profile, your photos in the app, your history, the safety copies and the temporary files. Only the language, theme and display settings remain.</p>
+  <p>A card or Caneo you delete goes to <strong>Settings › Trash</strong>. You can permanently delete it there right away, or empty the whole trash.</p>
+  <p>You can also erase everything at once in <strong>Settings › Erase my data</strong>. This removes your cards, your Caneo, the trash, your profile, your photos in the app, your history, the safety copies and the temporary files. Only the language, theme and display settings remain.</p>
   <p>Deleting the app from your iPhone removes those settings too. We have no copy, so we cannot recover anything once it is erased.</p>
+  <p><strong>Cards added to Apple Wallet stay there</strong>, even if you erase your data or delete Caneo. To remove them, open Wallet, tap the card, then the More button and Remove Pass. Apple then deletes the information that goes with it.</p>
   <p>What has already left Caneo is not erased: messages and files you sent, contacts you created, images you saved and original photos.</p>
 
   <h2>Your rights</h2>
-  <p>You view, correct, export and delete your data directly in the app. We hold none of it, including about children.</p>
+  <p>You view, correct, export and delete your data directly in the app. Apart from the messages you send us, we keep none of it, including about children.</p>
 
   <h2>Contact us</h2>
-  <p>For any question: <a class="mail" href="mailto:abasse.minte.2004@icloud.com">abasse.minte.2004@icloud.com</a></p>
+  <p>For any question: <a class="mail" href="mailto:wallette.pro@gmail.com">wallette.pro@gmail.com</a></p>
   <p>If you write to us, we receive your email address and your message. We use them only to answer you, and you can ask us to delete them.</p>
 
   <h2>Changes</h2>
